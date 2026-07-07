@@ -1,0 +1,7 @@
+acquisition_channel,acquired_customers,purchasing_customers,completed_orders,net_revenue,gross_margin,revenue_per_acquired_customer,purchaser_rate
+organic,205,192,504,108998.05,54491.05,531.7,0.937
+affiliate,209,187,475,107736.4,53602.4,515.49,0.895
+email,198,174,486,107443.1,53827.1,542.64,0.879
+paid_search,207,178,489,101228.3,50714.3,489.03,0.86
+direct,208,197,462,98074.9,48904.9,471.51,0.947
+paid_social,173,158,389,88511.5,44015.5,511.63,0.913

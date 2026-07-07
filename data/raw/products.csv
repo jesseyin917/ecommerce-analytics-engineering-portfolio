@@ -1,0 +1,11 @@
+product_id,product_name,category,unit_price,unit_cost
+P001,Everyday Backpack,Accessories,89.0,42.0
+P002,Wireless Keyboard,Electronics,129.0,69.0
+P003,Noise Cancelling Earbuds,Electronics,179.0,91.0
+P004,Running Shoes,Footwear,149.0,76.0
+P005,Yoga Mat,Fitness,59.0,22.0
+P006,Insulated Bottle,Accessories,39.0,14.0
+P007,Desk Lamp,Home Office,79.0,31.0
+P008,Standing Desk Converter,Home Office,249.0,138.0
+P009,Training Hoodie,Apparel,95.0,41.0
+P010,Merino T-shirt,Apparel,69.0,28.0
