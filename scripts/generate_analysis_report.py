@@ -1,4 +1,5 @@
 import sqlite3
+import shutil
 from pathlib import Path
 
 import matplotlib.pyplot as plt
@@ -9,8 +10,8 @@ PROJECT_DIR = Path(__file__).resolve().parents[1]
 DB_PATH = PROJECT_DIR / "ecommerce.db"
 DOCS_DIR = PROJECT_DIR / "docs"
 DASHBOARD_DIR = PROJECT_DIR / "dashboard"
+DOCS_ASSETS_DIR = DOCS_DIR / "assets"
 REPORT_PATH = DOCS_DIR / "analysis_report.md"
-GITHUB_IMAGE_BASE_URL = "https://raw.githubusercontent.com/jesseyin917/ecommerce-analytics-engineering-portfolio/main/dashboard"
 
 
 def query(conn, sql):
@@ -35,6 +36,7 @@ def save_bar_chart(df, x_col, y_col, title, ylabel, filename):
     output_path = DASHBOARD_DIR / filename
     plt.savefig(output_path, dpi=160)
     plt.close()
+    shutil.copy2(output_path, DOCS_ASSETS_DIR / filename)
     return output_path
 
 
@@ -48,6 +50,7 @@ def save_line_chart(df, x_col, y_col, title, ylabel, filename):
     output_path = DASHBOARD_DIR / filename
     plt.savefig(output_path, dpi=160)
     plt.close()
+    shutil.copy2(output_path, DOCS_ASSETS_DIR / filename)
     return output_path
 
 
@@ -57,6 +60,7 @@ def main():
 
     DOCS_DIR.mkdir(parents=True, exist_ok=True)
     DASHBOARD_DIR.mkdir(parents=True, exist_ok=True)
+    DOCS_ASSETS_DIR.mkdir(parents=True, exist_ok=True)
 
     with sqlite3.connect(DB_PATH) as conn:
         summary = query(
@@ -250,13 +254,13 @@ Returning customers contribute **{pct(returning_share)}** of completed-order rev
 
 ## Revenue Trend
 
-![Monthly net revenue]({GITHUB_IMAGE_BASE_URL}/{revenue_chart.name})
+![Monthly net revenue](assets/{revenue_chart.name})
 
 Monthly revenue is generated from completed orders only. This chart is useful for monitoring growth, seasonality, and unusual revenue dips that may require deeper investigation.
 
 ## Channel Performance
 
-![Channel net revenue]({GITHUB_IMAGE_BASE_URL}/{channel_chart.name})
+![Channel net revenue](assets/{channel_chart.name})
 
 | Channel | Customers | Purchasing Customers | Completed Orders | Net Revenue | Purchaser Rate |
 |---|---:|---:|---:|---:|---:|
@@ -274,7 +278,7 @@ Monthly revenue is generated from completed orders only. This chart is useful fo
 
 ## Customer Segmentation
 
-![Customer segments]({GITHUB_IMAGE_BASE_URL}/{segment_chart.name})
+![Customer segments](assets/{segment_chart.name})
 
 | Segment | Customers |
 |---|---:|
@@ -303,7 +307,7 @@ Monthly revenue is generated from completed orders only. This chart is useful fo
 
 ## Product Category Margin
 
-![Category gross margin]({GITHUB_IMAGE_BASE_URL}/{category_chart.name})
+![Category gross margin](assets/{category_chart.name})
 
 | Category | Units Sold | Gross Revenue | Gross Margin |
 |---|---:|---:|---:|

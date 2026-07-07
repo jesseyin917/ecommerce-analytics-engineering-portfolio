@@ -22,13 +22,13 @@ Returning customers contribute **61.1%** of completed-order revenue, so retentio
 
 ## Revenue Trend
 
-![Monthly net revenue](https://raw.githubusercontent.com/jesseyin917/ecommerce-analytics-engineering-portfolio/main/dashboard/monthly_net_revenue.png)
+![Monthly net revenue](assets/monthly_net_revenue.png)
 
 Monthly revenue is generated from completed orders only. This chart is useful for monitoring growth, seasonality, and unusual revenue dips that may require deeper investigation.
 
 ## Channel Performance
 
-![Channel net revenue](https://raw.githubusercontent.com/jesseyin917/ecommerce-analytics-engineering-portfolio/main/dashboard/channel_net_revenue.png)
+![Channel net revenue](assets/channel_net_revenue.png)
 
 | Channel | Customers | Purchasing Customers | Completed Orders | Net Revenue | Purchaser Rate |
 |---|---:|---:|---:|---:|---:|
@@ -43,7 +43,7 @@ Monthly revenue is generated from completed orders only. This chart is useful fo
 
 ## Customer Segmentation
 
-![Customer segments](https://raw.githubusercontent.com/jesseyin917/ecommerce-analytics-engineering-portfolio/main/dashboard/customer_segments.png)
+![Customer segments](assets/customer_segments.png)
 
 | Segment | Customers |
 |---|---:|
@@ -65,7 +65,7 @@ Monthly revenue is generated from completed orders only. This chart is useful fo
 
 ## Product Category Margin
 
-![Category gross margin](https://raw.githubusercontent.com/jesseyin917/ecommerce-analytics-engineering-portfolio/main/dashboard/category_gross_margin.png)
+![Category gross margin](assets/category_gross_margin.png)
 
 | Category | Units Sold | Gross Revenue | Gross Margin |
 |---|---:|---:|---:|
