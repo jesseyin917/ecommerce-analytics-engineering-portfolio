@@ -10,6 +10,7 @@ DB_PATH = PROJECT_DIR / "ecommerce.db"
 DOCS_DIR = PROJECT_DIR / "docs"
 DASHBOARD_DIR = PROJECT_DIR / "dashboard"
 REPORT_PATH = DOCS_DIR / "analysis_report.md"
+GITHUB_IMAGE_BASE_URL = "https://raw.githubusercontent.com/jesseyin917/ecommerce-analytics-engineering-portfolio/main/dashboard"
 
 
 def query(conn, sql):
@@ -249,13 +250,13 @@ Returning customers contribute **{pct(returning_share)}** of completed-order rev
 
 ## Revenue Trend
 
-![Monthly net revenue](../dashboard/{revenue_chart.name})
+![Monthly net revenue]({GITHUB_IMAGE_BASE_URL}/{revenue_chart.name})
 
 Monthly revenue is generated from completed orders only. This chart is useful for monitoring growth, seasonality, and unusual revenue dips that may require deeper investigation.
 
 ## Channel Performance
 
-![Channel net revenue](../dashboard/{channel_chart.name})
+![Channel net revenue]({GITHUB_IMAGE_BASE_URL}/{channel_chart.name})
 
 | Channel | Customers | Purchasing Customers | Completed Orders | Net Revenue | Purchaser Rate |
 |---|---:|---:|---:|---:|---:|
@@ -273,7 +274,7 @@ Monthly revenue is generated from completed orders only. This chart is useful fo
 
 ## Customer Segmentation
 
-![Customer segments](../dashboard/{segment_chart.name})
+![Customer segments]({GITHUB_IMAGE_BASE_URL}/{segment_chart.name})
 
 | Segment | Customers |
 |---|---:|
@@ -302,7 +303,7 @@ Monthly revenue is generated from completed orders only. This chart is useful fo
 
 ## Product Category Margin
 
-![Category gross margin](../dashboard/{category_chart.name})
+![Category gross margin]({GITHUB_IMAGE_BASE_URL}/{category_chart.name})
 
 | Category | Units Sold | Gross Revenue | Gross Margin |
 |---|---:|---:|---:|
