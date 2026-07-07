@@ -43,6 +43,7 @@ Run the project from this folder:
 ```bash
 python3 scripts/generate_sample_data.py
 python3 scripts/run_sql_pipeline.py
+python3 scripts/generate_analysis_report.py
 ```
 
 The pipeline creates:
@@ -53,6 +54,23 @@ The pipeline creates:
 - `data/processed/mart_daily_revenue.csv`
 - `data/processed/mart_customer_cohorts.csv`
 - `data/processed/mart_channel_performance.csv`
+
+## Analysis Outputs
+
+The analysis report is available at [`docs/analysis_report.md`](docs/analysis_report.md).
+
+It includes:
+
+- Executive summary
+- Revenue trend analysis
+- Channel performance analysis
+- Customer segmentation
+- New vs returning customer revenue
+- Product category margin analysis
+- Cohort retention analysis
+- Business recommendations
+
+Charts are exported to [`dashboard/`](dashboard/).
 
 ## Skills Demonstrated
 
